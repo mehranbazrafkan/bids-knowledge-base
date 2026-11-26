@@ -1,0 +1,10 @@
+{
+  "format": "bidsmgr-ai-full-data/1",
+  "created_at": "2026-11-24T15:00:04+01:00",
+  "dataset": "C:\\Users\\Mehran\\Desktop\\Temp\\Bids Manager - Smaple Data\\ttt\\test",
+  "findings": 219,
+  "saved": 219,
+  "failed": [],
+  "aborted": "",
+  "note": "Each .json file holds the prompt a real question would send (system_prompt, user_prompt, intent, retrieval outcome) and no answer. `output` is null for that reason."
+}

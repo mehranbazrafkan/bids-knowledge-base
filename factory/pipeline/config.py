@@ -109,6 +109,7 @@ AUTHORITIES = [
     "dataset_example",
     "schema_archive",
     "generated",
+    "application_implementation",  # rules/behavior of external applications (e.g. BIDS-Manager)
 ]
 
 # ---------------------------------------------------------------------------
